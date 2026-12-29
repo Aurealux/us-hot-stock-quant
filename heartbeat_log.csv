@@ -1,0 +1,2 @@
+started_utc,fetched_utc,asset_class,price_source,market_status,data_status,coverage,gap_minutes,equity,provisional,fetch_error
+2026-12-29T16:05:22.846258+00:00,2026-12-29T16:07:58.319295+00:00,us_stock,stooq,OPEN,FRESH,1.0,,999.55,False,

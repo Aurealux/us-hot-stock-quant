@@ -1,0 +1,107 @@
+{
+  "cash": 100.0,
+  "positions": {
+    "IONQ": {
+      "qty": 5.468056653090997,
+      "entry": 32.902
+    },
+    "USAR": {
+      "qty": 24.39457627118644,
+      "entry": 7.375
+    },
+    "RGTI": {
+      "qty": 16.5815668202765,
+      "entry": 10.85
+    },
+    "ASTS": {
+      "qty": 6.621641516378358,
+      "entry": 27.17
+    },
+    "CRWV": {
+      "qty": 3.1408868715083798,
+      "entry": 57.28
+    }
+  },
+  "peak_equity": 1000.0,
+  "trades": [
+    {
+      "time": "2026-12-29T16:05:22.846258+00:00",
+      "side": "BUY",
+      "symbol": "IONQ",
+      "price": 32.902,
+      "qty": 5.468056653090997,
+      "fee": 0.09
+    },
+    {
+      "time": "2026-12-29T16:05:22.846258+00:00",
+      "side": "BUY",
+      "symbol": "USAR",
+      "price": 7.375,
+      "qty": 24.39457627118644,
+      "fee": 0.09
+    },
+    {
+      "time": "2026-12-29T16:05:22.846258+00:00",
+      "side": "BUY",
+      "symbol": "RGTI",
+      "price": 10.85,
+      "qty": 16.5815668202765,
+      "fee": 0.09
+    },
+    {
+      "time": "2026-12-29T16:05:22.846258+00:00",
+      "side": "BUY",
+      "symbol": "ASTS",
+      "price": 27.17,
+      "qty": 6.621641516378358,
+      "fee": 0.09
+    },
+    {
+      "time": "2026-12-29T16:05:22.846258+00:00",
+      "side": "BUY",
+      "symbol": "CRWV",
+      "price": 57.28,
+      "qty": 3.1408868715083798,
+      "fee": 0.09
+    }
+  ],
+  "runs": 1,
+  "last_run": "2026-12-29T16:05:22.846258+00:00",
+  "last_prices": {
+    "IONQ": 32.902,
+    "USAR": 7.375,
+    "RGTI": 10.85,
+    "ASTS": 27.17,
+    "CRWV": 57.28
+  },
+  "equity": 999.55,
+  "drawdown": -0.00045000000000006146,
+  "first_run_date": "2026-12-29",
+  "forward_days": 1,
+  "strategy_version": "hot-v1-2026-12-30",
+  "data_quality": {
+    "data_status": "FRESH",
+    "market_status": "OPEN",
+    "price_source": "stooq",
+    "fetched_utc": "2026-12-29T16:07:58.319295+00:00",
+    "coverage": 1.0,
+    "gap_minutes": null,
+    "provisional": false,
+    "fetch_error": ""
+  },
+  "heartbeat_history": [
+    {
+      "started_utc": "2026-12-29T16:05:22.846258+00:00",
+      "fetched_utc": "2026-12-29T16:07:58.319295+00:00",
+      "asset_class": "us_stock",
+      "price_source": "stooq",
+      "market_status": "OPEN",
+      "data_status": "FRESH",
+      "coverage": 1.0,
+      "gap_minutes": null,
+      "equity": 999.55,
+      "provisional": false,
+      "fetch_error": ""
+    }
+  ]
+}
