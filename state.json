@@ -65,28 +65,28 @@
       "fee": 0.09
     }
   ],
-  "runs": 2,
-  "last_run": "2026-12-29T16:17:01.583903+00:00",
+  "runs": 3,
+  "last_run": "2026-12-29T22:18:44.474434+00:00",
   "last_prices": {
-    "IONQ": 32.795,
-    "USAR": 7.325,
-    "RGTI": 10.682,
-    "ASTS": 26.96,
-    "CRWV": 57.2
+    "IONQ": 32.05,
+    "USAR": 7.24,
+    "RGTI": 10.56,
+    "ASTS": 26.47,
+    "CRWV": 56.46
   },
-  "equity": 993.3176702305934,
-  "drawdown": -0.006682329769406525,
+  "equity": 979.5786172609744,
+  "drawdown": -0.020421382739025606,
   "first_run_date": "2026-12-29",
   "forward_days": 1,
   "strategy_version": "hot-v1-2026-12-30",
   "data_quality": {
-    "data_status": "FRESH",
-    "market_status": "OPEN",
+    "data_status": "SESSION_CLOSED",
+    "market_status": "AFTER_HOURS",
     "price_source": "stooq",
-    "fetched_utc": "2026-12-29T16:17:05.200804+00:00",
+    "fetched_utc": "2026-12-29T22:18:47.091898+00:00",
     "coverage": 1.0,
-    "gap_minutes": 11.6,
-    "provisional": false,
+    "gap_minutes": 361.7,
+    "provisional": true,
     "fetch_error": ""
   },
   "heartbeat_history": [
@@ -114,6 +114,19 @@
       "gap_minutes": 11.6,
       "equity": 993.32,
       "provisional": false,
+      "fetch_error": ""
+    },
+    {
+      "started_utc": "2026-12-29T22:18:44.474434+00:00",
+      "fetched_utc": "2026-12-29T22:18:47.091898+00:00",
+      "asset_class": "us_stock",
+      "price_source": "stooq",
+      "market_status": "AFTER_HOURS",
+      "data_status": "SESSION_CLOSED",
+      "coverage": 1.0,
+      "gap_minutes": 361.7,
+      "equity": 979.58,
+      "provisional": true,
       "fetch_error": ""
     }
   ]
