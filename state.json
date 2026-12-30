@@ -65,8 +65,8 @@
       "fee": 0.09
     }
   ],
-  "runs": 4,
-  "last_run": "2026-12-30T02:53:33.907604+00:00",
+  "runs": 5,
+  "last_run": "2026-12-30T10:15:17.059186+00:00",
   "last_prices": {
     "IONQ": 32.05,
     "USAR": 7.24,
@@ -81,11 +81,11 @@
   "strategy_version": "hot-v1-2026-12-30",
   "data_quality": {
     "data_status": "SESSION_CLOSED",
-    "market_status": "CLOSED",
+    "market_status": "PRE_MARKET",
     "price_source": "stooq",
-    "fetched_utc": "2026-12-30T02:53:37.597715+00:00",
+    "fetched_utc": "2026-12-30T10:15:20.453017+00:00",
     "coverage": 1.0,
-    "gap_minutes": 274.8,
+    "gap_minutes": 441.7,
     "provisional": true,
     "fetch_error": ""
   },
@@ -138,6 +138,19 @@
       "data_status": "SESSION_CLOSED",
       "coverage": 1.0,
       "gap_minutes": 274.8,
+      "equity": 979.58,
+      "provisional": true,
+      "fetch_error": ""
+    },
+    {
+      "started_utc": "2026-12-30T10:15:17.059186+00:00",
+      "fetched_utc": "2026-12-30T10:15:20.453017+00:00",
+      "asset_class": "us_stock",
+      "price_source": "stooq",
+      "market_status": "PRE_MARKET",
+      "data_status": "SESSION_CLOSED",
+      "coverage": 1.0,
+      "gap_minutes": 441.7,
       "equity": 979.58,
       "provisional": true,
       "fetch_error": ""
