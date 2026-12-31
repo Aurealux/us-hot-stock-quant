@@ -1,13 +1,9 @@
 {
-  "cash": 592.7545927386495,
+  "cash": 755.2555642801242,
   "positions": {
     "IONQ": {
       "qty": 5.468056653090997,
       "entry": 32.902
-    },
-    "RGTI": {
-      "qty": 16.5815668202765,
-      "entry": 10.85
     }
   },
   "peak_equity": 1000.0,
@@ -78,30 +74,39 @@
       "qty": 3.1408868715083798,
       "fee": 0.08488246770251397,
       "change": -0.056389664804469386
+    },
+    {
+      "time": "2026-12-31T19:01:23.769625+00:00",
+      "side": "SELL",
+      "symbol": "RGTI",
+      "price": 9.805,
+      "qty": 16.5815668202765,
+      "fee": 0.08129113133640554,
+      "change": -0.09631336405529956
     }
   ],
-  "runs": 9,
-  "last_run": "2026-12-31T11:36:22.271006+00:00",
+  "runs": 10,
+  "last_run": "2026-12-31T19:01:23.769625+00:00",
   "last_prices": {
-    "IONQ": 33.92,
-    "USAR": 6.63,
-    "RGTI": 10.47,
-    "ASTS": 25.19,
-    "CRWV": 53.82
+    "IONQ": 32.74,
+    "USAR": 6.37,
+    "RGTI": 9.805,
+    "ASTS": 24.24,
+    "CRWV": 51.2
   },
-  "equity": 951.8400790197911,
-  "drawdown": -0.048159920980208826,
+  "equity": 934.2797391023234,
+  "drawdown": -0.06572026089767657,
   "first_run_date": "2026-12-29",
   "forward_days": 3,
   "strategy_version": "hot-v1-2026-12-30",
   "data_quality": {
-    "data_status": "SESSION_CLOSED",
-    "market_status": "PRE_MARKET",
+    "data_status": "DELAYED",
+    "market_status": "OPEN",
     "price_source": "stooq",
-    "fetched_utc": "2026-12-31T11:36:25.909938+00:00",
+    "fetched_utc": "2026-12-31T19:01:27.588833+00:00",
     "coverage": 1.0,
-    "gap_minutes": 485.4,
-    "provisional": true,
+    "gap_minutes": 445.0,
+    "provisional": false,
     "fetch_error": ""
   },
   "heartbeat_history": [
@@ -220,6 +225,19 @@
       "gap_minutes": 485.4,
       "equity": 951.84,
       "provisional": true,
+      "fetch_error": ""
+    },
+    {
+      "started_utc": "2026-12-31T19:01:23.769625+00:00",
+      "fetched_utc": "2026-12-31T19:01:27.588833+00:00",
+      "asset_class": "us_stock",
+      "price_source": "stooq",
+      "market_status": "OPEN",
+      "data_status": "DELAYED",
+      "coverage": 1.0,
+      "gap_minutes": 445.0,
+      "equity": 934.28,
+      "provisional": false,
       "fetch_error": ""
     }
   ]
